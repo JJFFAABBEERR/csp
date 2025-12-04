@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSP </title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="estilo.css" rel="stylesheet">
+        
+</head>
+<body>
+    <div class="bg-animation"></div>
+
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <div class="logo">🧠 CSP</div>
+            <ul class="nav-links">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#courses">Cursos</a></li>
+                <li><a href="#benefits">Beneficios</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="floating-element">🧠</div>
+        <div class="floating-element">⚡</div>
+        <div class="floating-element">🌟</div>
+        
+        <div class="container hero-content">
+            <h1>✨ CSP</h1>
+            <p class="hero-subtitle">
+                Transforma tu vida con programas de aprendizaje que redefinen la manera de vivir el éxito. 
+                Equilibra tu bienestar físico, emocional y mental a través de métodos científicamente probados.
+            </p>
+            
+            <!-- Quick Access Buttons -->
+            <div class="quick-access">
+                <a href="#ralentizar" class="quick-btn" onclick="scrollToCourse('ralentizar')">
+                    <i class="fas fa-tachometer-alt"></i>
+                    Ferrari
+                </a>
+                <a href="#armonia" class="quick-btn" onclick="scrollToCourse('armonia')">
+                    <i class="fas fa-yin-yang"></i>
+                    Ralentizar-Nos
+                </a>
+                <a href="#combo" class="quick-btn" onclick="scrollToCourse('combo')">
+                    <i class="fas fa-star"></i>
+                    Transformación Completa
+                </a>
+            </div>
+            
+            <a href="#courses" class="cta-main">
+                <i class="fas fa-rocket" style="margin-right: 10px;"></i>
+                Descubre Nuestros Cursos
+            </a>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses">
+        <div class="container">
+            <h2 class="section-title">Nuestros Programas de Transformación</h2>
+            
+            <div class="courses-grid">
+                <!-- Course 1: Ralentizar-Nos -->
+                <div class="course-card" id="ralentizar" data-course="ralentizar">
+                    <div class="course-icon">🏎️✨</div>
+                    <h3 class="course-title">Programa Ferrari</h3>
+                    <p class="course-description">
+                        ¿El mundo te lleva a ir a la velocidad del Ferrari. Estas preparado?
+                        La sociedad actual nos lleva a presionar al máximo el acelarador cada día,
+                        nos encanta  ir de prisa, esto genera una sensación de  placer constante que abre un ciclo Rápido
+                        de adicción a la DOPAMINA, quieriendo hacer y hacer más cosas cada vez y a gran velocidad.
+                        Siempre ocupados en multitareas con agendas llenas, sin tiempo libre, sin delegar, sin disfrutar, 
+                        sin enfocarte en diseñar tu propio proceso.
+                        
+                        Vivir en automático ocasiona el aumento del stress</p>
+                    <ul class="course-features">
+                        <li><i class="fas fa-clock"></i> Ansiedad</li>
+                        <li><i class="fas fa-video"></i> Dificultad para conciliar el sueño</li>
+                        <li><i class="fas fa-users"></i> Sensación de agotamiento emocional</li>
+                        <li><i class="fas fa-user"></i> Poca concentración y atención</li>
+                         "El viaje de la vida no es sólo llegar a la meta es aprender a disfrutar del viaje"</li>
+                         <br>
+                         "El alto rendimiento sin equilibrio solo te lleva al caos físico y mental"</li>
+                    </ul>
+                    <div class="course-price"></div>
+                    <button class="select-course-btn" onclick="selectCourse('ralentizar', 'Programa Ralentizar-Nos', 497)">
+                        <i class="fas fa-rocket"></i> Seleccionar Curso
+                    </button>
+                </div>
+
+                <!-- Course 2: Mente y Cuerpo en Armonía -->
+                <div class="course-card" id="armonia" data-course="armonia">
+                    <div class="course-icon">🧘‍♀️💫</div>
+                    <h3 class="course-title">Mente y Cuerpo en Armonía</h3>
+                    <p class="course-description">
+                        Programa de inmersión total donde experimentarás cambios reales a nivel físico y emocional. 
+                        Conecta con tu cuerpo desde la inteligencia sensorial y activa tu cerebro con la neuroquímica necesaria.
+                    </p>
+                    <ul class="course-features">
+                        <li><i class="fas fa-dive"></i> Inmersión total transformadora</li>
+                        <li><i class="fas fa-heartbeat"></i> Cambios físicos y emocionales reales</li>
+                        <li><i class="fas fa-hand-sparkles"></i> Desarrollo de inteligencia sensorial</li>
+                        <li><i class="fas fa-brain"></i> Activación cerebral optimizada</li>
+                        <li><i class="fas fa-leaf"></i> Regulación del sistema nervioso</li>
+                        <li><i class="fas fa-circle"></i> Enfoque holístico integral</li>
+                        <li><i class="fas fa-check-circle"></i> Resultados medibles garantizados</li>
+                    </ul>
+                    <div class="course-price"></div>
+                    <button class="select-course-btn" onclick="selectCourse('armonia', 'Mente y Cuerpo en Armonía', 397)">
+                        <i class="fas fa-heart"></i> Seleccionar Curso
+                    </button>
+                </div>
+
+                <!-- Course 3: Combo Completo -->
+                <div class="course-card" id="combo" data-course="combo">
+                    <div class="course-icon">⭐🚀</div>
+                    <h3 class="course-title">Transformación Completa</h3>
+                    <p class="course-description">
+                        La combinación perfecta de ambos programas para una transformación integral. 
+                        La opción más completa para redefinir tu vida y alcanzar tu máximo potencial con el mejor precio.
+                    </p>
+                    <ul class="course-features">
+                        <li><i class="fas fa-crown"></i> Programa Ralentizar-Nos completo</li>
+                        <li><i class="fas fa-gem"></i> Mente y Cuerpo en Armonía incluido</li>
+                        <li><i class="fas fa-plus-circle"></i> Sesiones adicionales de seguimiento</li>
+                        <li><i class="fas fa-gift"></i> Material exclusivo de apoyo premium</li>
+                        <li><i class="fas fa-vip"></i> Acceso prioritario a nuevos contenidos</li>
+                        <li><i class="fas fa-users-crown"></i> Comunidad VIP exclusiva</li>
+                        <li><i class="fas fa-shield-check"></i> Garantía de satisfacción total</li>
+                    </ul>
+                    <div class="course-price"><span style="font-size: 1.2rem; text-decoration: line-through; color: rgba(255,255,255,0.6); margin-left: 10px;"></span></div>
+                    <button class="select-course-btn" onclick="selectCourse('combo', 'Transformación Completa')">
+                        <i class="fas fa-star"></i> Seleccionar Curso VIP
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits">
+        <div class="container">
+            <h2 class="section-title">¿Por qué elegir CSP?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <i class="fas fa-brain"></i>
+                    <h3>Neuroquímica Cerebral</h3>
+                    <p>Activa tu cerebro con la neuroquímica necesaria para regular tu sistema nervioso de manera efectiva y saludable.</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-balance-scale"></i>
+                    <h3>Equilibrio Total</h3>
+                    <p>Aprende a equilibrar el bienestar físico, emocional y mental para un rendimiento óptimo sin caos.</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-user-md"></i>
+                    <h3>Enfoque Científico</h3>
+                    <p>Basado en psicología clínica, psicología deportiva y neurociencia aplicada con resultados comprobados.</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-users"></i>
+                    <h3>Acompañamiento Personal</h3>
+                    <p>Sesiones individuales y grupales para un seguimiento personalizado de tu progreso y transformación.</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-lightning-bolt"></i>
+                    <h3>Resultados Rápidos</h3>
+                    <p>Metodología probada que genera cambios visibles y medibles desde las primeras semanas de aplicación.</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Garantía Total</h3>
+                    <p>Respaldamos nuestros programas con garantía de satisfacción y resultados o te devolvemos tu inversión.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Modal -->
+    <div id="registrationModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 style="text-align: center; margin-bottom: 1rem; color: #333; font-size: 2rem;">
+                🎯 Inscríbete en: <span id="selectedCourseName" style="color: #667eea;"></span>
+            </h2>
+            <p style="text-align: center; font-size: 1.3rem; color: #4ade80; font-weight: 700; margin-bottom: 2rem;">
+                Precio: $<span id="selectedCoursePrice"></span>
+            </p>
+            
+            <form id="registrationForm" onsubmit="submitRegistration(event)">
+                <div class="form-group">
+                    <label for="fullName"><i class="fas fa-user"></i> Nombre Completo *</label>
+                    <input type="text" id="fullName" name="fullName" required placeholder="Ingresa tu nombre completo">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email"><i class="fas fa-envelope"></i> Correo Electrónico *</label>
+                    <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone"><i class="fas fa-phone"></i> Teléfono *</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="+57 300 123 4567">
+                </div>
+                
+                <div class="form-group">
+                    <label for="country"><i class="fas fa-globe"></i> País</label>
+                    <select id="country" name="country">
+                        <option value="">Selecciona tu país</option>
+                        <option value="co">🇨🇴 Colombia</option>
+                        <option value="mx">🇲🇽 México</option>
+                        <option value="ar">🇦🇷 Argentina</option>
+                        <option value="pe">🇵🇪 Perú</option>
+                        <option value="ec">🇪🇨 Ecuador</option>
+                        <option value="cl">🇨🇱 Chile</option>
+                        <option value="ve">🇻🇪 Venezuela</option>
+                        <option value="us">🇺🇸 Estados Unidos</option>
+                        <option value="es">🇪🇸 España</option>
+                        <option value="other">🌍 Otro</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="motivation"><i class="fas fa-lightbulb"></i> ¿Qué te motiva a tomar este curso?</label>
+                    <textarea id="motivation" name="motivation" rows="4" placeholder="Cuéntanos brevemente sobre tus objetivos y qué esperas lograr con este programa..."></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="paymentMethod"><i class="fas fa-credit-card"></i> Método de Pago Preferido</label>
+                    <select id="paymentMethod" name="paymentMethod">
+                        <option value="credit">💳 Tarjeta de Crédito</option>
+                        <option value="debit">💳 Tarjeta de Débito</option>
+                        <option value="paypal">🏦 PayPal</option>
+                        <option value="transfer">🏧 Transferencia Bancaria</option>
+                        <option value="installments">📊 Pago en Cuotas</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="register-btn">
+                    <i class="fas fa-rocket"></i>
+                    Proceder al Pago - $<span id="finalPrice"></span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div style="margin-bottom: 2rem;">
+                <h3 style="color: #667eea; font-size: 1.8rem; margin-bottom: 1rem;">🧠 CSP</h3>
+                <p style="font-size: 1.1rem; margin-bottom: 1rem;">Transforma tu vida • Equilibra tu mente • Alcanza tu potencial</p>
+                <div style="display: flex; justify-content: center; gap: 2rem; margin: 1.5rem 0;">
+                    <a href="https://www.instagram.com/psic.sugeybedoya?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" style="color: #667eea; font-size: 1.5rem; transition: transform 0.3s;" onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" style="color: #667eea; font-size: 1.5rem; transition: transform 0.3s;" onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="https://w.app/voebdo" style="color: #667eea; font-size: 1.5rem; transition: transform 0.3s;" onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="#" style="color: #667eea; font-size: 1.5rem; transition: transform 0.3s;" onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'">
+                        <i class="fab fa-telegram"></i>
+                    </a>
+                </div>
+            </div>
+            <p>&copy; 2024 CSP. Todos los derechos reservados.</p>
+            <p style="margin-top: 0.5rem; font-size: 0.9rem; opacity: 0.7;">
+                El alto rendimiento sin equilibrio solo te lleva al caos físico y mental
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        let selectedCourse = null;
+
+        function selectCourse(courseId, courseName, price) {
+            // Remove previous selections
+            document.querySelectorAll('.select-course-btn').forEach(btn => {
+                btn.classList.remove('selected');
+                btn.innerHTML = btn.innerHTML.replace('✓ Curso Seleccionado', btn.getAttribute('data-original') || btn.innerHTML);
+            });
+
+            // Mark current selection
+            const currentBtn = event.target;
+            if (!currentBtn.getAttribute('data-original')) {
+                currentBtn.setAttribute('data-original', currentBtn.innerHTML);
+            }
+            currentBtn.classList.add('selected');
+            currentBtn.innerHTML = '<i class="fas fa-check-circle"></i> ✓ Curso Seleccionado';
+            currentBtn.classList.add('success-animation');
+
+            // Store selection
+            selectedCourse = {
+                id: courseId,
+                name: courseName,
+                price: price
+            };
+
+            // Show registration modal with animation
+            document.getElementById('selectedCourseName').textContent = courseName;
+            document.getElementById('selectedCoursePrice').textContent = price;
+            document.getElementById('finalPrice').textContent = price;
+            document.getElementById('registrationModal').style.display = 'block';
+
+            // Add entrance animation
+            setTimeout(() => {
+                document.querySelector('.modal-content').style.animation = 'modalSlideIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+            }, 10);
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('registrationModal');
+            const modalContent = document.querySelector('.modal-content');
+            
+            // Add exit animation
+            modalContent.style.animation = 'modalSlideOut 0.3s ease-in forwards';
+            
+            setTimeout(() => {
+                modal.style.display = 'none';
+                modalContent.style.animation = '';
+            }, 300);
+        }
+
+        // Add exit animation keyframes
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes modalSlideOut {
+                from {
+                    opacity: 1;
+                    transform: translateY(0) scale(1);
+                }
+                to {
+                    opacity: 0;
+                    transform: translateY(-50px) scale(0.9);
+                }
+            }
+        `;
+        document.head.appendChild(style);
+
+        function submitRegistration(event) {
+            event.preventDefault();
+            
+            const formData = new FormData(event.target);
+            const registrationData = {
+                course: selectedCourse,
+                student: {
+                    fullName: formData.get('fullName'),
+                    email: formData.get('email'),
+                    phone: formData.get('phone'),
+                    country: formData.get('country'),
+                    motivation: formData.get('motivation'),
+                    paymentMethod: formData.get('paymentMethod')
+                },
+                timestamp: new Date().toISOString()
+            };
+
+            // Simulate loading
+            const submitBtn = event.target.querySelector('.register-btn');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Procesando...';
+            submitBtn.disabled = true;
+
+            // Here you would typically send the data to your server
+            console.log('Registration Data:', registrationData);
+            
+            setTimeout(() => {
+                // Show success message with better UX
+                const successMessage = `
+                    🎉 ¡Excelente ${registrationData.student.fullName}!
+                    
+                    Tu inscripción para "${selectedCourse.name}" ha sido procesada exitosamente.
+                    
+                    📧 Recibirás un email de confirmación en los próximos minutos
+                    📱 Nuestro equipo te contactará dentro de las próximas 2 horas para proceder con el pago y darte acceso inmediato al curso
+                    
+                    ¡Prepárate para transformar tu vida! 🚀
+                `;
+                
+                alert(successMessage);
+                
+                // Reset form and UI
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+                closeModal();
+                event.target.reset();
+                
+                // Reset course selection
+                document.querySelectorAll('.select-course-btn').forEach(btn => {
+                    btn.classList.remove('selected', 'success-animation');
+                    btn.innerHTML = btn.getAttribute('data-original') || btn.innerHTML;
+                });
+                selectedCourse = null;
+            }, 2000);
+        }
+
+        function scrollToCourse(courseId) {
+            const courseElement = document.getElementById(courseId);
+            if (courseElement) {
+                courseElement.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'center'
+                });
+                
+                // Add highlight effect
+                courseElement.style.transform = 'scale(1.05)';
+                courseElement.style.boxShadow = '0 30px 80px rgba(102, 126, 234, 0.5)';
+                
+                setTimeout(() => {
+                    courseElement.style.transform = '';
+                    courseElement.style.boxShadow = '';
+                }, 2000);
+            }
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            const modal = document.getElementById('registrationModal');
+            if (event.target === modal) {
+                closeModal();
+            }
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(10, 10, 10, 0.95)';
+                header.style.borderBottom = '1px solid rgba(102, 126, 234, 0.3)';
+            } else {
+                header.style.background = 'rgba(10, 10, 10, 0.8)';
+                header.style.borderBottom = '1px solid rgba(255, 255, 255, 0.1)';
+            }
+        });
+
+        // Parallax effect for floating elements
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const parallax = document.querySelectorAll('.floating-element');
+            
+            parallax.forEach((element, index) => {
+                const speed = 0.5 + (index * 0.1);
+                element.style.transform = `translateY(${scrolled * speed}px) rotate(${scrolled * 0.1}deg)`;
+            });
+        });
+
+        // Add intersection observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe course cards and benefit items
+        document.addEventListener('DOMContentLoaded', () => {
+            const animateElements = document.querySelectorAll('.course-card, .benefit-item');
+            animateElements.forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(30px)';
+                el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
